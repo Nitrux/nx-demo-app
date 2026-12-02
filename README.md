@@ -2,7 +2,7 @@
 
 Demo App is a simple app that showcases the MauiKit QML controls as used by Nitrux.
 
-![Demo App](https://nxos.org/wp-content/uploads/2026/08/valenz.png)
+![Demo App]()
 > Demo App, an interactive demo app.
 
 ## Requirements
