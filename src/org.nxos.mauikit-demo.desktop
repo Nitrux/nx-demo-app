@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=MauiKit Demo
+Comment=Explore MauiKit controls and frameworks
+Exec=mauikit-demo
+Icon=applications-graphics
+Terminal=false
+Categories=Development;Qt;
+StartupNotify=true

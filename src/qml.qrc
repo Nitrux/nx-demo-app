@@ -1,0 +1,25 @@
+<RCC>
+    <qresource prefix="/mauikit-demo">
+        <file>main.qml</file>
+        <file>FloatingActions.qml</file>
+        <file>ControlIndex.qml</file>
+        <file>views/InputControlsPage.qml</file>
+        <file>views/ActionsPage.qml</file>
+        <file>views/ViewsPage.qml</file>
+        <file>views/FileBrowsingPage.qml</file>
+        <file>views/NavigationPage.qml</file>
+        <file>views/LayoutsPage.qml</file>
+        <file>views/DialogsPage.qml</file>
+        <file>views/frameworks/AccountsPage.qml</file>
+        <file>views/frameworks/ArchiverPage.qml</file>
+        <file>views/frameworks/AudioPage.qml</file>
+        <file>views/frameworks/CalendarPage.qml</file>
+        <file>views/frameworks/DocumentsPage.qml</file>
+        <file>views/frameworks/FileBrowsingPage.qml</file>
+        <file>views/frameworks/ImageEditorPreview.qml</file>
+        <file>views/frameworks/ImageToolsPage.qml</file>
+        <file>views/frameworks/OCRPreview.qml</file>
+        <file>views/frameworks/TerminalPage.qml</file>
+        <file>views/frameworks/TextEditorPage.qml</file>
+    </qresource>
+</RCC>
