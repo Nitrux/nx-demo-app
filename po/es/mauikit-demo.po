@@ -1,0 +1,39 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the nx-demo-app package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: nx-demo-app\n"
+"Report-Msgid-Bugs-To: https://github.com/Nitrux/nx-demo-app/issues\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: TolkTolk\n"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["98963dc7a13c74186b072b751b297154384195746e9ab50b013d4d4b710789f8",
+# "contextual:bd172e7e10259d68784ab6afc12347ad3bd28abda6d78cc0449ddcf66ac70040"]]
+# TolkTolk records:
+# [["98963dc7a13c74186b072b751b297154384195746e9ab50b013d4d4b710789f8",
+# "contextual:bd172e7e10259d68784ab6afc12347ad3bd28abda6d78cc0449ddcf66ac70040"]]
+# TolkTolk records:
+# [["98963dc7a13c74186b072b751b297154384195746e9ab50b013d4d4b710789f8",
+# "contextual:bd172e7e10259d68784ab6afc12347ad3bd28abda6d78cc0449ddcf66ac70040"]]
+#: src/main.cpp:40
+#, fuzzy
+msgid "A MauiKit demo app."
+msgstr "A MauiKit demo app."
+
+# Machine translated by TolkTolk.
+#: src/main.cpp:42
+msgid "© %1 Made by Nitrux | Built with MauiKit"
+msgstr "© %1 Hecho por Nitrux | Construido con MauiKit"
