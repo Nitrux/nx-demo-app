@@ -19,15 +19,17 @@ msgstr ""
 "X-Generator: TolkTolk\n"
 
 # Machine translated by TolkTolk.
+#
+#
 # TolkTolk records:
 # [["98963dc7a13c74186b072b751b297154384195746e9ab50b013d4d4b710789f8",
 # "contextual:528fdd1c21fd18bc8a9f997495be5f32a1dc9411f3017bb334d52a8d22833055"]]
 # TolkTolk records:
 # [["98963dc7a13c74186b072b751b297154384195746e9ab50b013d4d4b710789f8",
-# "contextual:528fdd1c21fd18bc8a9f997495be5f32a1dc9411f3017bb334d52a8d22833055"]]
+# "contextual:493de78548988c19de6e815a054800e8b647166b0636c6592e2136ad25166b15"]]
 # TolkTolk records:
 # [["98963dc7a13c74186b072b751b297154384195746e9ab50b013d4d4b710789f8",
-# "contextual:528fdd1c21fd18bc8a9f997495be5f32a1dc9411f3017bb334d52a8d22833055"]]
+# "contextual:493de78548988c19de6e815a054800e8b647166b0636c6592e2136ad25166b15"]]
 #: src/main.cpp:40
 #, fuzzy
 msgid "A MauiKit demo app."
@@ -36,7 +38,7 @@ msgstr "A MauiKit demo app."
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["3ae3a1b639667f2e48e99e7b1aaade642b8f05e6ba42c01211f171fa21bb9ace",
-# "contextual:15390e48b92f9b9b5deb7eaba8d94a5e9f058e4aac3ea8867deecc8e9dd267c1"]]
+# "contextual:4ff96e8e5dc2a54e1bcadd41d922efc303140b9e55dc6c2844c3d40a8e8a7c52"]]
 #: src/main.cpp:42
 msgid "© %1 Made by Nitrux | Built with MauiKit"
 msgstr "© %1 Entwickelt von Nitrux | Erstellt mit MauiKit"
