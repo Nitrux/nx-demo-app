@@ -1115,8 +1115,8 @@ TolkTolk records: [["4a776c40c7750fa16cf3adc34590402eb0cc90185674be203abe4fdd118
         <message>
             <source>Maui.FlexSectionItem feedback</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["7ff69a3e55f6e9e6a65d8da0f13e4aac5cf6d4a5e0081aed5fee8d360fce882d", "contextual:f7f98098c9c17ca77e10ed007024fb8c751420a42107b204874e08a324952a9a"]]</translatorcomment>
-            <translation type="unfinished">Maui.FlexSectionItem feedback</translation>
+TolkTolk records: [["4627770b17e0027e673b7d381792f985bd5d54952b8a0e789318f89fff0e4118", "contextual:f7f98098c9c17ca77e10ed007024fb8c751420a42107b204874e08a324952a9a"]]</translatorcomment>
+            <translation>Maui.FlexSectionItem de feedback</translation>
         </message>
         <message>
             <source>Keep a warning, error, or success message beside the content it explains.</source>
@@ -2742,7 +2742,7 @@ TolkTolk records: [["76891d6dddf24ca468637f477450d45d5eee4dcfecea5fa6d4785304cc6
             <source>DocumentHandler.formatName / enableSyntaxHighlighting / theme</source>
             <translatorcomment>Machine translated by TolkTolk.
 TolkTolk records: [["84d12ad01aaa892ab76daa9107b632ae0d90afcf2c0808cb877b158e1384018e", "contextual:c06400f83124288be5089b292ca1df7a92aff675d97c5d7e566fe45e7b060481"]]</translatorcomment>
-            <translation type="unfinished">DocumentHandler.formatName / enableSyntaxHighlighting / theme</translation>
+            <translation>DocumentHandler.formatName / enableSyntaxHighlighting / theme</translation>
         </message>
         <message>
             <source>Choose a syntax definition and a highlighting theme.</source>

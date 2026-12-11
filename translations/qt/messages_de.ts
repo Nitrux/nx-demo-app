@@ -2742,7 +2742,7 @@ TolkTolk records: [["f4eb600fa5e4941060f393500fdd80d62f2b779f70217a64f28e25281d2
             <source>DocumentHandler.formatName / enableSyntaxHighlighting / theme</source>
             <translatorcomment>Machine translated by TolkTolk.
 TolkTolk records: [["84d12ad01aaa892ab76daa9107b632ae0d90afcf2c0808cb877b158e1384018e", "contextual:487aaab915b470a7988f6cd4731cba0232ac000d1a2e24f09733296d026267e6"]]</translatorcomment>
-            <translation type="unfinished">DocumentHandler.formatName / enableSyntaxHighlighting / theme</translation>
+            <translation>DocumentHandler.formatName / enableSyntaxHighlighting / theme</translation>
         </message>
         <message>
             <source>Choose a syntax definition and a highlighting theme.</source>

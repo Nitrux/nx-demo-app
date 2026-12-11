@@ -2694,7 +2694,7 @@ TolkTolk records: [["ec98b727fde10e200137dba2e4291ecfabe72ee22f75a72e8e817ddd844
             <source>DocumentHandler.fileUrl / text / modified / autoSave</source>
             <translatorcomment>Machine translated by TolkTolk.
 TolkTolk records: [["903708ca6909c028bf2d4a0b63d97c3b16537f5801ef530dedf2e05462c4a2b2", "contextual:001c606bb0a4e913f28e1643f1a81639e97a66ea790b3409b11311b93593330d"]]</translatorcomment>
-            <translation type="unfinished">DocumentHandler.fileUrl / text / modified / autoSave</translation>
+            <translation>DocumentHandler.fileUrl / text / modified / autoSave</translation>
         </message>
         <message>
             <source>Load a local file, read or modify its text, inspect unsaved changes, and control automatic saving.</source>
@@ -2742,7 +2742,7 @@ TolkTolk records: [["ee06eae1cdbce0a6c34eee0c971dc5a5e619535bcd435e26744ec07a0c1
             <source>DocumentHandler.formatName / enableSyntaxHighlighting / theme</source>
             <translatorcomment>Machine translated by TolkTolk.
 TolkTolk records: [["84d12ad01aaa892ab76daa9107b632ae0d90afcf2c0808cb877b158e1384018e", "contextual:e6eb7dd4df0c53b5f97ce8f4bfd607f9b63f44e50ec9a708d116afe4897548e0"]]</translatorcomment>
-            <translation type="unfinished">DocumentHandler.formatName / enableSyntaxHighlighting / theme</translation>
+            <translation>DocumentHandler.formatName / enableSyntaxHighlighting / theme</translation>
         </message>
         <message>
             <source>Choose a syntax definition and a highlighting theme.</source>
